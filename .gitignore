@@ -1,0 +1,11 @@
+.DS_Store
+*.mp4
+*.mov
+*.pdf
+*.pptx
+~$*
+tmp/
+output/
+screenshots/
+__pycache__/
+
